@@ -1,0 +1,22 @@
+[font]
+size = 10.0
+
+[window]
+opacity = 0.9
+
+[font.normal]
+family = "JetbrainsMono Nerd Font"
+style = "Bold"
+
+[colors.primary]
+background = "#1e1e2e"
+
+[[keyboard.bindings]]
+key = "V"
+mods = "Control"
+action = "Paste"
+
+[[keyboard.bindings]]
+key = "Back"
+mods = "Control"
+chars = "\u0017"
